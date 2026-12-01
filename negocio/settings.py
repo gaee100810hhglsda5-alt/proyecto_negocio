@@ -13,7 +13,6 @@ For the full list of settings and their values, see
 https://docs.djangoproject.com/en/6.1/ref/settings/
 """
 
-
 from pathlib import Path
 import os
 import dj_database_url
@@ -22,28 +21,19 @@ import dj_database_url
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
 BASE_DIR = Path(__file__).resolve().parent.parent
 
-
-
-
 # Quick-start development settings - unsuitable for production
 # See https://docs.djangoproject.com/en/6.1/howto/deployment/checklist/
-
 
 # SECURITY WARNING: keep the secret key used in production secret!
 SECRET_KEY = 'django-insecure-5at2jrj606$4f8)2qyatay^xbqt-1p#&^@o=htd&9i@n7b-z@d'
 
-
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = os.environ.get('DEBUG', 'True') == 'True'
-
 
 ALLOWED_HOSTS = ['.onrender.com']
 
 
-
-
 # Application definition
-
 
 INSTALLED_APPS = [
     'django.contrib.admin',
@@ -67,9 +57,7 @@ MIDDLEWARE = [
     'django.middleware.clickjacking.XFrameOptionsMiddleware',
 ]
 
-
 ROOT_URLCONF = 'negocio.urls'
-
 
 TEMPLATES = [
     {
@@ -86,10 +74,7 @@ TEMPLATES = [
     },
 ]
 
-
 WSGI_APPLICATION = 'negocio.wsgi.application'
-
-
 
 
 # Database
@@ -106,12 +91,8 @@ DATABASES = {
     )
 }
 
-
-
-
 # Password validation
 # https://docs.djangoproject.com/en/6.1/ref/settings/#auth-password-validators
-
 
 AUTH_PASSWORD_VALIDATORS = [
     {
@@ -128,35 +109,21 @@ AUTH_PASSWORD_VALIDATORS = [
     },
 ]
 
-
-
-
 # Internationalization
 # https://docs.djangoproject.com/en/6.1/topics/i18n/
 
-
 LANGUAGE_CODE = 'es-mx'
-
 
 TIME_ZONE = 'America/Mexico_City'
 
-
 USE_I18N = True
 
-
 USE_TZ = True
-
-
-
 
 # Static files (CSS, JavaScript, Images)
 # https://docs.djangoproject.com/en/6.1/howto/static-files/
 
-
 STATIC_URL = 'static/'
-
-
-
 
 # Email
 # https://docs.djangoproject.com/en/6.1/topics/email/#topic-email-configuration
@@ -170,7 +137,6 @@ MAILERS = {
 LOGIN_URL = 'login'
 LOGIN_REDIRECT_URL = 'inicio'
 LOGOUT_REDIRECT_URL = 'inicio'
-
 
 # Carpeta donde collectstatic reunirá todos los archivos
 STATIC_ROOT = os.path.join(BASE_DIR, "staticfiles")
